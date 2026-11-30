@@ -1,4 +1,7 @@
 Place Name,Link Type,URL,Error Status
+APEX VETERINARY CLINIC,Website,https://www.apexvetclinic.com/,URL Error: timed out
+FRANKEL VETERINARY CENTRE,Website,https://frankelvet.com.sg,URL Error: _ssl.c:1000: The handshake operation timed out
+POINT VETERINARY SURGERY,Website,http://www.pointveterinarysurgery.com/,HTTP Error 520
 The Pet Safari - The STAR,Website,https://thepetsafari.com/sg/store-themes-concepts/the-star-vista/,HTTP Error 404
 My Pet Store,Website,http://mypetstoresg.com/,URL Error: [Errno -2] Name or service not known
 Doggie Delight,Website,http://doggiedelight.com.sg/,URL Error: [Errno -2] Name or service not known
