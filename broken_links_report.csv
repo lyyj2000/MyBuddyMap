@@ -1,5 +1,5 @@
 Place Name,Link Type,URL,Error Status
-FURRYTAILS VETERINARY CLINIC PTE LTD,Website,https://furrytailsvet.com.sg/,HTTP 202
+ISLAND VETERINARY CLINIC,Website,https://www.ivc.com.sg/contacts/,HTTP Error 500
 THE VETERINARY CLINIC (HOLLAND VILLAGE),Website,https://vetclinic.sg,URL Error: timed out
 Beyond Paws,Instagram,https://www.instagram.com/beyond.paws/,HTTP Error 429
 Cloud Pet Grooming and Daycare Service,Instagram,https://www.instagram.com/cloudgrooming.sg,HTTP Error 429
@@ -20,7 +20,7 @@ Pet Lovers Centre - Sixth Avenue Bukit Timah,Instagram,https://www.instagram.com
 Just4Pets Grooming - Holland Village,Instagram,https://www.instagram.com/just4pets.sg/?hl=en,HTTP Error 429
 Pet Grooming / SOPRA GINZA Singapore Bukit Timah,Instagram,https://www.instagram.com/sopraginza.sg/?hl=en,HTTP Error 429
 Fluffy Hearts Pets & Dogs Grooming,Instagram,https://www.instagram.com/fluffyheartssg/,HTTP Error 429
-The Pet Safari - The STAR,Website,https://thepetsafari.com/sg/store-themes-concepts/the-star-vista/,HTTP 202
+The Pet Safari - The STAR,Website,https://thepetsafari.com/sg/store-themes-concepts/the-star-vista/,HTTP Error 404
 Grooming Oasis,Instagram,https://www.instagram.com/groomingoasis_,HTTP Error 429
 Tailored Tails (Bukit Timah),Instagram,https://www.instagram.com/tailoredtailssg,HTTP Error 429
 Tailored Tails (Bukit Timah),Website,https://www.instagram.com/tailoredtailssg?igsh=MTE5ZWFqdzBkdXM1cw%3D%3D&utm_source=qr,HTTP Error 429
@@ -73,7 +73,6 @@ The Cut Pet Grooming & Spa,Instagram,https://www.instagram.com/the_cut_pet_groom
 PAWLISH Pet Grooming by Superpets (Senja),Instagram,https://www.instagram.com/superpets.sg,HTTP Error 429
 My Pup Squad,Instagram,https://www.instagram.com/mypetstore_sg,HTTP Error 429
 Likeable Pets | Mobile Cat and Dog Grooming in Singapore,Instagram,https://www.instagram.com/likeablepets,HTTP Error 429
-Likeable Pets | Mobile Cat and Dog Grooming in Singapore,Website,https://www.likeablepets.com.sg/,HTTP 202
 PawBabies,Instagram,https://www.instagram.com/pawbabies.sg,HTTP Error 429
 PawBabies,Website,https://www.instagram.com/pawbabies.sg,HTTP Error 429
 Furrest Pets,Instagram,https://www.instagram.com/furrestpets,HTTP Error 429
@@ -117,7 +116,6 @@ A Beautiful Day Café Tea Room + Cocktail Bar,Website,http://abeautifulday.asia/
 Surrey Hills Grocer - VivoCity (Pet Friendly),Instagram,https://www.instagram.com/surreyhillsgrocer.sg,HTTP Error 429
 Catmosphere Cat Cafe,Instagram,https://www.instagram.com/catmosphere.catcafe,HTTP Error 429
 "Alyssadolls Cat Cafe | Boarding | Pedigree British Shorthair&BLH,Ragdoll",Instagram,https://www.instagram.com/alyssadollscattery,HTTP Error 429
-"Alyssadolls Cat Cafe | Boarding | Pedigree British Shorthair&BLH,Ragdoll",Website,http://www.alyssadolls.com/,HTTP 202
 Sync Haus,Instagram,https://www.instagram.com/synchaus.sg/?hl=en,HTTP Error 429
 Wildseed Cafe At The Garage,Instagram,https://www.instagram.com/wildseedsg,HTTP Error 429
 Fur Kids,Instagram,https://www.instagram.com/furkidssg/,HTTP Error 429
@@ -145,7 +143,6 @@ Luxe Pets,Website,https://www.instagram.com/luxepets_sg/,HTTP Error 429
 CALI Rochester Park – Pet-Friendly Restaurant & Bar,Instagram,https://www.instagram.com/cali.singapore,HTTP Error 429
 Under Der Linden,Instagram,https://www.instagram.com/underderlindensg,HTTP Error 429
 Nekoya Cat Hotel – King Albert Park,Instagram,https://www.instagram.com/nekoya.co,HTTP Error 429
-Nekoya Cat Hotel – King Albert Park,Website,http://nekoya.co/,HTTP 202
 PetsCraft,Instagram,https://www.instagram.com/petscraft.sg/?hl=en,HTTP Error 429
 Dock Yard Cafe by Eat What,Website,http://eatwhat.com.sg/,URL Error: [Errno -2] Name or service not known
 Baker & Cook - Eng Kong Park,Instagram,https://www.instagram.com/bakerandcooksg,HTTP Error 429
@@ -161,7 +158,6 @@ Canopy Jurong Lake Gardens,Instagram,https://www.instagram.com/canopygardendinin
 Canopy Jurong Lake Gardens,Website,http://www.canopygardendining.com/,HTTP Error 308
 Seng House — Hainanese-Western Café in Tanjong Katong,Instagram,https://www.instagram.com/senghousesg,HTTP Error 429
 Wildseed Café at The Alkaff Mansion,Instagram,https://www.instagram.com/wildseedsg,HTTP Error 429
-Pergola Terrace Cafe,Website,https://swissclub.org.sg/restaurants/,HTTP 202
 Great Nanyang Heritage Cafe 大南洋 (Geneo),Instagram,https://www.instagram.com/greatnanyang,HTTP Error 429
 Seoul Paw,Instagram,https://www.instagram.com/lunimini_,HTTP Error 429
 Baker & Cook - Chip Bee Gardens,Instagram,https://www.instagram.com/bakerandcooksg,HTTP Error 429
@@ -286,7 +282,6 @@ Jurong Lake Gardens Dog Run ,Instagram,https://www.instagram.com/nparksgovsg,HTT
 Punggol Waterway Park Dog Run ,Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
 Coney Island Park,Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
 Mount Faber Park,Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
-Mount Faber Park,Website,https://www.nparks.gov.sg,HTTP Error 502
 Yishun Park Dog Run ,Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
 Bishan-Ang Mo Kio Park (Dog Run),Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
 West Coast Park (Dog Run & Wash),Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
@@ -313,7 +308,6 @@ APAWZ Dogsports & Talents Academy,Instagram,https://www.instagram.com/apawz.acad
 APAWZ Dogsports & Talents Academy,Website,https://apawz.com,URL Error: timed out
 PokéDog Training,Instagram,https://www.instagram.com/pokedogtraining,HTTP Error 429
 Canopy Walk Kent Ridge,Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
-Canopy Walk Kent Ridge,Website,https://www.nparks.gov.sg,HTTP Error 502
 Zhenghua Nature Park,Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
 Tanjong Beach (Sentosa),Instagram,https://www.instagram.com/sentosa_singapore,HTTP Error 429
 Pasir Ris Beach,Instagram,https://www.instagram.com/nparksgovsg,HTTP Error 429
